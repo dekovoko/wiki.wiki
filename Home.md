@@ -1,8 +1,10 @@
 ## Linux関連
 * カーネルパニック時に再起動させたい
 <pre>
-# vim /etc/sysctl.conf
-kernel.panic = 15 (※_カーネルパニック後から再起動させたい秒数_)
+# vim /etc/sysctl.con
+ (最終行に以下を追加)
+ kernel.panic = 15 (※_カーネルパニック後から再起動させたい秒数_)
+# sysctl -p (※設定反映)
 </pre>
 
 
