@@ -7,6 +7,10 @@
 # sysctl -p (※設定反映)
 </pre>
 
+## python
+* hashlibモジュールを入れたら、何するにも [**ImportError: No module named _md5**] のエラーが出る
+→ 対応中...
+
 
 ## 飲み場/食べ場
 
