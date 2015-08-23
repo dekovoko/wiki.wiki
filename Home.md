@@ -8,7 +8,6 @@
 </pre>
 
 ## python
-* hashlibモジュールを入れたら、何するにも [**ImportError: No module named _md5**] のエラーが出る
 
 → 対応中...
 
